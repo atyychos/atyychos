@@ -40,10 +40,10 @@
 ### 📖 Currently Learning
 
 - [x] ECBA fundamentals — BABOK's six knowledge areas
-- [x] BRD masterclass — 12-section BRD, projects and case studies
-- [x] Excel analytics toolkit — 15 sections, 5-phase roadmap
+- [x] Business Strategy analytics and consulting projects and case studies
+- [x] Excel analytics and PowerBi toolkit
 - [x] Python fundamentals — small logic-building projects
-- [x] Case Study for Business Consulting
+- [x] Behavioral science  
 
 </td>
 
